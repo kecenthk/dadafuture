@@ -758,6 +758,13 @@ export type CaseItem = {
   result: string;
   services: string[];
   image: string;
+  story?: {
+    background: string;
+    challenge: string;
+    actions: string[];
+    outcome: string;
+    method: string;
+  };
 };
 
 export const CASES: CaseItem[] = [
@@ -770,6 +777,20 @@ export const CASES: CaseItem[] = [
     data: "陶瓷 + 金屬複合結構件",
     result: "工業新材料製造企業出海，離岸數字孵化代表案例",
     services: ["獨立站建站", "SEO/GEO", "LinkedIn 開發"],
+    story: {
+      background:
+        "一家做陶瓷 + 金屬複合結構件的工業新材料企業，技術過硬，但海外客户長期把中國供應商當「代工」，品牌與議價能力弱。",
+      challenge:
+        "產品屬於工業中間品，採購決策鏈長；官網缺失，海外工程師與採購無法驗證工藝能力；詢盤依賴展會和老客户轉介紹。",
+      actions: [
+        "重建英文獨立站，按工藝、設備、檢測與應用場景組織內容",
+        "補齊產品參數、認證與案例，建立可被搜索與 AI 引用的技術資料庫",
+        "用 LinkedIn 主動觸達海外採購與工程負責人，配合 SEO 長尾詞承接",
+      ],
+      outcome:
+        "官網成為海外客户驗證能力的入口，詢盤從單一展會渠道轉為「搜索 + LinkedIn + 官網」組合，形成離岸數字孵化的可複製路徑。",
+      method: "工業中間品出海，先把「技術可信度」做成可檢索的頁面，再用人脈渠道放大。",
+    },
     image: img("industrial ceramic metal composite parts manufacturing, high-tech material factory, precision engineering"),
   },
   {
@@ -781,6 +802,17 @@ export const CASES: CaseItem[] = [
     data: "靜音場景爆品",
     result: "隔音艙產品室內靜音場景應用，爆品邏輯打穿細分品類",
     services: ["爆款共創", "內容運營", "獨立站建站"],
+    story: {
+      background: "靜音倉原本是工程類產品，客户集中在 B 端，C 端幾乎空白。",
+      challenge: "品類認知低，用户不知道自己需要「靜音空間」；產品單價高，純參數説服力不足。",
+      actions: [
+        "把產品從「隔音設備」重新定義為「室內靜音場景解決方案」",
+        "用場景內容與短視頻建立需求，把 B 端能力翻譯成 C 端語言",
+        "獨立站承接搜索與內容流量，形成從種草到詢盤的閉環",
+      ],
+      outcome: "打開室內靜音場景的 C 端需求，產品進入辦公、居家、直播等新場景，爆品邏輯在細分品類成立。",
+      method: "技術型產品做 C 端，先翻譯場景，再翻譯參數。",
+    },
     image: img("modern acoustic soundproof pod booth in stylish office interior, premium furniture product, minimalist design"),
   },
   {
@@ -792,6 +824,17 @@ export const CASES: CaseItem[] = [
     data: "大健康出海標杆",
     result: "高端滋補品出海，國貨出海東南亞及全球市場代表",
     services: ["Facebook 投放", "跨境直播", "私域運營"],
+    story: {
+      background: "立白集團旗下、30 年曆史的高端滋補品牌，有產品與供應鏈，但海外市場認知幾乎為零。",
+      challenge: "滋補品類文化門檻高，海外華人與本地用户對功效、用法、信任背書都不瞭解；平台規則與合規要求複雜。",
+      actions: [
+        "以港澳與東南亞華人市場為切口，建立品牌內容與信任體系",
+        "Facebook 投放 + 跨境直播組合，先做人羣驗證再做規模",
+        "私域承接復購，把一次性購買轉成長期關係",
+      ],
+      outcome: "高端滋補品完成出海冷啓動，形成「內容 + 直播 + 私域」的可複製模型，成為大健康出海標杆。",
+      method: "文化型品類出海，先做信任，再做規模。",
+    },
     image: img("premium chinese nourishment gift boxes elegant packaging, luxury health supplement products, gold and red"),
   },
   {
@@ -814,6 +857,17 @@ export const CASES: CaseItem[] = [
     data: "3 小時 1200 萬+",
     result: "抖音本土直播 + 合規講解 + 短視頻引流的標杆專場",
     services: ["2C 直播", "抖音運營", "短視頻引流"],
+    story: {
+      background: "進口美妝與大健康品牌，需要一場能同時建立信任與銷量的專場。",
+      challenge: "進口品牌在抖音缺少本土信任；單純低價衝量會傷害品牌；合規講解容易枯燥。",
+      actions: [
+        "用「專業講解 + 真實體驗」重構直播腳本",
+        "短視頻預熱引流，直播間承接轉化",
+        "合規話術前置，降低售後與平台風險",
+      ],
+      outcome: "單場 3 小時 1200 萬+，形成「短視頻引流 + 直播轉化 + 合規講解」的標杆專場模型。",
+      method: "高客單進口品，用專業內容換信任，用信任換轉化。",
+    },
     image: img("professional e-commerce live streaming studio with cosmetics products, host presenting beauty products on camera"),
   },
   {
@@ -825,6 +879,17 @@ export const CASES: CaseItem[] = [
     data: "實景實測帶貨",
     result: "家宴猛火灶品類冠軍，實景實測短視頻帶貨，中式社交廚房場景",
     services: ["爆款共創", "短視頻帶貨"],
+    story: {
+      background: "中式社交廚房場景的猛火灶，產品差異化明顯，但品類沒有強勢品牌。",
+      challenge: "用户對「猛火」缺乏量化認知；線下體驗強、線上表達難。",
+      actions: [
+        "用實景實測短視頻把「火力」變成可視對比",
+        "圍繞家宴、聚會場景做內容，綁定中式社交廚房",
+        "直播間承接，形成內容到成交的短鏈路",
+      ],
+      outcome: "成為家宴猛火灶品類冠軍，實景實測內容成為可複用的帶貨模板。",
+      method: "體驗型產品，把參數變成可看見的對比。",
+    },
     image: img("powerful chinese commercial wok burner stove, commercial kitchen equipment, flame cooking demonstration"),
   },
   {
@@ -836,6 +901,17 @@ export const CASES: CaseItem[] = [
     data: "B+C 雙線獲客",
     result: "東方美學高端入户門，短視頻種草 + 線索轉化，服務別墅與高端住宅業主",
     services: ["內容運營", "私域轉化", "招商"],
+    story: {
+      background: "東方美學高端入户門，產品力強，但客户分散在別墅與高端住宅業主，獲客成本高。",
+      challenge: "高客單、低頻次，純投放 ROI 不穩定；B 端經銷商與 C 端業主需求不同。",
+      actions: [
+        "用短視頻種草建立「東方美學入户門」品類認知",
+        "內容分層：C 端看顏值與案例，B 端看招商政策與利潤",
+        "私域承接高意向客户，預約到店與上門測量",
+      ],
+      outcome: "形成 B+C 雙線獲客，短視頻內容持續帶來線索，私域轉化率提升。",
+      method: "高客單低頻品類，用內容建立品類認知，用私域承接決策。",
+    },
     image: img("luxury chinese style entrance door, premium villa front door design, eastern aesthetics architecture"),
   },
   {

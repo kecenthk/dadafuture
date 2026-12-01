@@ -59,6 +59,7 @@ export const commonCopy = {
     servicesTitle: "Core Services",
     pricing: "Pricing & Engagement",
     why: "Why DADAFUTURE",
+    compare: "Compare options",
     contactTitle: "Contact Us",
     contactPerson: "Business contact",
     wechatTip: "Same number on WeChat — mention “growth plan” for priority handling",

@@ -756,6 +756,13 @@ export type CaseItem = {
   result: string;
   services: string[];
   image: string;
+  story?: {
+    background: string;
+    challenge: string;
+    actions: string[];
+    outcome: string;
+    method: string;
+  };
 };
 
 export const CASES: CaseItem[] = [
@@ -768,6 +775,20 @@ export const CASES: CaseItem[] = [
     data: "陶瓷 + 金属复合结构件",
     result: "工业新材料制造企业出海，离岸数字孵化代表案例",
     services: ["独立站建站", "SEO/GEO", "LinkedIn 开发"],
+    story: {
+      background:
+        "一家做陶瓷 + 金属复合结构件的工业新材料企业，技术过硬，但海外客户长期把中国供应商当「代工」，品牌与议价能力弱。",
+      challenge:
+        "产品属于工业中间品，采购决策链长；官网缺失，海外工程师与采购无法验证工艺能力；询盘依赖展会和老客户转介绍。",
+      actions: [
+        "重建英文独立站，按工艺、设备、检测与应用场景组织内容",
+        "补齐产品参数、认证与案例，建立可被搜索与 AI 引用的技术资料库",
+        "用 LinkedIn 主动触达海外采购与工程负责人，配合 SEO 长尾词承接",
+      ],
+      outcome:
+        "官网成为海外客户验证能力的入口，询盘从单一展会渠道转为「搜索 + LinkedIn + 官网」组合，形成离岸数字孵化的可复制路径。",
+      method: "工业中间品出海，先把「技术可信度」做成可检索的页面，再用人脉渠道放大。",
+    },
     image: img("industrial ceramic metal composite parts manufacturing, high-tech material factory, precision engineering"),
   },
   {
@@ -779,6 +800,17 @@ export const CASES: CaseItem[] = [
     data: "静音场景爆品",
     result: "隔音舱产品室内静音场景应用，爆品逻辑打穿细分品类",
     services: ["爆款共创", "内容运营", "独立站建站"],
+    story: {
+      background: "静音仓原本是工程类产品，客户集中在 B 端，C 端几乎空白。",
+      challenge: "品类认知低，用户不知道自己需要「静音空间」；产品单价高，纯参数说服力不足。",
+      actions: [
+        "把产品从「隔音设备」重新定义为「室内静音场景解决方案」",
+        "用场景内容与短视频建立需求，把 B 端能力翻译成 C 端语言",
+        "独立站承接搜索与内容流量，形成从种草到询盘的闭环",
+      ],
+      outcome: "打开室内静音场景的 C 端需求，产品进入办公、居家、直播等新场景，爆品逻辑在细分品类成立。",
+      method: "技术型产品做 C 端，先翻译场景，再翻译参数。",
+    },
     image: img("modern acoustic soundproof pod booth in stylish office interior, premium furniture product, minimalist design"),
   },
   {
@@ -790,6 +822,17 @@ export const CASES: CaseItem[] = [
     data: "大健康出海标杆",
     result: "高端滋补品出海，国货出海东南亚及全球市场代表",
     services: ["Facebook 投放", "跨境直播", "私域运营"],
+    story: {
+      background: "立白集团旗下、30 年历史的高端滋补品牌，有产品与供应链，但海外市场认知几乎为零。",
+      challenge: "滋补品类文化门槛高，海外华人与本地用户对功效、用法、信任背书都不了解；平台规则与合规要求复杂。",
+      actions: [
+        "以港澳与东南亚华人市场为切口，建立品牌内容与信任体系",
+        "Facebook 投放 + 跨境直播组合，先做人群验证再做规模",
+        "私域承接复购，把一次性购买转成长期关系",
+      ],
+      outcome: "高端滋补品完成出海冷启动，形成「内容 + 直播 + 私域」的可复制模型，成为大健康出海标杆。",
+      method: "文化型品类出海，先做信任，再做规模。",
+    },
     image: img("premium chinese nourishment gift boxes elegant packaging, luxury health supplement products, gold and red"),
   },
   {
@@ -812,6 +855,17 @@ export const CASES: CaseItem[] = [
     data: "3 小时 1200 万+",
     result: "抖音本土直播 + 合规讲解 + 短视频引流的标杆专场",
     services: ["2C 直播", "抖音运营", "短视频引流"],
+    story: {
+      background: "进口美妆与大健康品牌，需要一场能同时建立信任与销量的专场。",
+      challenge: "进口品牌在抖音缺少本土信任；单纯低价冲量会伤害品牌；合规讲解容易枯燥。",
+      actions: [
+        "用「专业讲解 + 真实体验」重构直播脚本",
+        "短视频预热引流，直播间承接转化",
+        "合规话术前置，降低售后与平台风险",
+      ],
+      outcome: "单场 3 小时 1200 万+，形成「短视频引流 + 直播转化 + 合规讲解」的标杆专场模型。",
+      method: "高客单进口品，用专业内容换信任，用信任换转化。",
+    },
     image: img("professional e-commerce live streaming studio with cosmetics products, host presenting beauty products on camera"),
   },
   {
@@ -823,6 +877,17 @@ export const CASES: CaseItem[] = [
     data: "实景实测带货",
     result: "家宴猛火灶品类冠军，实景实测短视频带货，中式社交厨房场景",
     services: ["爆款共创", "短视频带货"],
+    story: {
+      background: "中式社交厨房场景的猛火灶，产品差异化明显，但品类没有强势品牌。",
+      challenge: "用户对「猛火」缺乏量化认知；线下体验强、线上表达难。",
+      actions: [
+        "用实景实测短视频把「火力」变成可视对比",
+        "围绕家宴、聚会场景做内容，绑定中式社交厨房",
+        "直播间承接，形成内容到成交的短链路",
+      ],
+      outcome: "成为家宴猛火灶品类冠军，实景实测内容成为可复用的带货模板。",
+      method: "体验型产品，把参数变成可看见的对比。",
+    },
     image: img("powerful chinese commercial wok burner stove, commercial kitchen equipment, flame cooking demonstration"),
   },
   {
@@ -834,6 +899,17 @@ export const CASES: CaseItem[] = [
     data: "B+C 双线获客",
     result: "东方美学高端入户门，短视频种草 + 线索转化，服务别墅与高端住宅业主",
     services: ["内容运营", "私域转化", "招商"],
+    story: {
+      background: "东方美学高端入户门，产品力强，但客户分散在别墅与高端住宅业主，获客成本高。",
+      challenge: "高客单、低频次，纯投放 ROI 不稳定；B 端经销商与 C 端业主需求不同。",
+      actions: [
+        "用短视频种草建立「东方美学入户门」品类认知",
+        "内容分层：C 端看颜值与案例，B 端看招商政策与利润",
+        "私域承接高意向客户，预约到店与上门测量",
+      ],
+      outcome: "形成 B+C 双线获客，短视频内容持续带来线索，私域转化率提升。",
+      method: "高客单低频品类，用内容建立品类认知，用私域承接决策。",
+    },
     image: img("luxury chinese style entrance door, premium villa front door design, eastern aesthetics architecture"),
   },
   {

@@ -1,7 +1,8 @@
 import type { MetadataRoute } from "next";
-import { SERVICES, SOLUTIONS } from "@/lib/data";
+import { CASES, SERVICES, SOLUTIONS } from "@/lib/data";
 import { LOCALES, localizePath } from "@/lib/i18n/config";
 import { REPORTS, reportHref } from "@/lib/research/reports";
+import { compareEntries } from "@/lib/content/compare/zh";
 
 const BASE = "https://www.dadafuture.com";
 const LAST_MODIFIED = "2026-12-01";
@@ -42,7 +43,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/services", priority: 0.9, changeFrequency: "weekly" },
     { path: "/pricing", priority: 0.9, changeFrequency: "monthly" },
     { path: "/why", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/compare", priority: 0.8, changeFrequency: "monthly" },
+    ...compareEntries.map((e) => ({
+      path: `/compare/${e.slug}`,
+      priority: 0.7,
+      changeFrequency: "monthly" as const,
+    })),
     { path: "/cases", priority: 0.9, changeFrequency: "weekly" },
+    ...CASES.filter((c) => c.story).map((c) => ({
+      path: `/cases/${c.id}`,
+      priority: 0.7,
+      changeFrequency: "monthly" as const,
+    })),
     { path: "/about", priority: 0.8, changeFrequency: "monthly" },
     { path: "/training", priority: 0.8, changeFrequency: "monthly" },
     { path: "/news", priority: 0.6, changeFrequency: "weekly" },

@@ -24,6 +24,12 @@ export default function CaseTabs({
   const [tab, setTab] = useState("all");
   const tabs = [{ slug: "all", name: copy.all }, ...tracks];
   const list = tab === "all" ? cases : cases.filter((c) => c.track.includes(tab));
+  const labels =
+    locale === "en"
+      ? { background: "Background", outcome: "Outcome", method: "Playbook" }
+      : locale === "zh-HK"
+        ? { background: "背景", outcome: "結果", method: "方法" }
+        : { background: "背景", outcome: "结果", method: "方法" };
 
   return (
     <div>
@@ -56,11 +62,28 @@ export default function CaseTabs({
                 {c.industry}
               </span>
             </div>
-            <div className="p-5">
+            <div className="flex flex-1 flex-col p-5">
               <p className="text-xl font-black text-amber-700">{c.data}</p>
               <h3 className="mt-1 font-bold text-brand-800">{c.client}</h3>
               <p className="mt-1 text-xs text-sub">{c.clientType}</p>
-              <p className="mt-2 text-sm leading-relaxed text-sub">{c.result}</p>
+              {c.story ? (
+                <>
+                  <p className="mt-3 line-clamp-2 text-sm leading-relaxed text-sub">
+                    <span className="font-semibold text-brand-800">{labels.background}：</span>
+                    {c.story.background}
+                  </p>
+                  <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-sub">
+                    <span className="font-semibold text-brand-800">{labels.outcome}：</span>
+                    {c.story.outcome}
+                  </p>
+                  <p className="mt-2 line-clamp-2 border-l-2 border-amber-500 pl-2 text-xs leading-relaxed text-sub">
+                    <span className="font-semibold text-amber-700">{labels.method}：</span>
+                    {c.story.method}
+                  </p>
+                </>
+              ) : (
+                <p className="mt-2 text-sm leading-relaxed text-sub">{c.result}</p>
+              )}
               <div className="mt-3 flex flex-wrap gap-1.5">
                 {c.services.map((s) => (
                   <span key={s} className="rounded-full bg-surface px-2.5 py-1 text-[11px] text-brand-700">
@@ -68,6 +91,15 @@ export default function CaseTabs({
                   </span>
                 ))}
               </div>
+              {c.story && (
+                <Link
+                  href={localizePath(`/cases/${c.id}`, locale)}
+                  className="mt-auto inline-flex items-center gap-1 pt-3 text-xs font-semibold text-amber-700 transition hover:text-amber-600"
+                >
+                  {locale === "en" ? "View full case" : "查看完整案例"}
+                  <ArrowRight className="h-3.5 w-3.5" />
+                </Link>
+              )}
             </div>
           </article>
         ))}

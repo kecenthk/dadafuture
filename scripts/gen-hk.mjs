@@ -21,6 +21,7 @@ const pairs = [
   ["lib/content/pages/zh/services.ts", "lib/content/pages/hk/services.ts"],
   ["lib/content/pages/zh/pricing.ts", "lib/content/pages/hk/pricing.ts"],
   ["lib/content/pages/zh/why.ts", "lib/content/pages/hk/why.ts"],
+  ["lib/content/compare/zh.ts", "lib/content/compare/hk.ts"],
   ["lib/content/pages/zh/service-detail.ts", "lib/content/pages/hk/service-detail.ts"],
   ["lib/content/pages/zh/solutions.ts", "lib/content/pages/hk/solutions.ts"],
   ["lib/content/pages/zh/training.ts", "lib/content/pages/hk/training.ts"],

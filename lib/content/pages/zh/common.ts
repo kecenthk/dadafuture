@@ -60,6 +60,7 @@ export const commonCopy = {
     servicesTitle: "核心服务",
     pricing: "价格与合作方式",
     why: "为什么是搭搭未来",
+    compare: "对比与选型",
     contactTitle: "联系我们",
     contactPerson: "业务联系",
     wechatTip: "微信同号，备注「出海方案」优先通过",

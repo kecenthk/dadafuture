@@ -761,6 +761,13 @@ export type CaseItem = {
   result: string;
   services: string[];
   image: string;
+  story?: {
+    background: string;
+    challenge: string;
+    actions: string[];
+    outcome: string;
+    method: string;
+  };
 };
 
 export const CASES: CaseItem[] = [
@@ -773,6 +780,21 @@ export const CASES: CaseItem[] = [
     data: "Ceramic + metal composite structural parts",
     result: "An industrial new-material manufacturer going global — a representative offshore digital incubation case",
     services: ["Website development", "SEO/GEO", "LinkedIn outbound"],
+    story: {
+      background:
+        "An industrial new-material manufacturer producing ceramic-metal composite structural parts. Strong engineering, but overseas buyers treated it as a contract manufacturer with weak brand and pricing power.",
+      challenge:
+        "Industrial intermediate products have long buying chains. Without a website, overseas engineers and buyers could not verify process capability; inquiries depended on trade shows and referrals.",
+      actions: [
+        "Rebuilt the English website around processes, equipment, testing and application scenarios",
+        "Added specifications, certifications and cases to create a technical library that search engines and AI can cite",
+        "Used LinkedIn outreach to buyers and engineering leads, supported by long-tail SEO",
+      ],
+      outcome:
+        "The website became the entry point for overseas capability verification. Inquiries shifted from trade shows alone to a mix of search, LinkedIn and the website, creating a repeatable offshore digital incubation path.",
+      method:
+        "For industrial intermediates, turn technical credibility into crawlable pages first, then amplify through relationship channels.",
+    },
     image: img("industrial ceramic metal composite parts manufacturing, high-tech material factory, precision engineering"),
   },
   {
@@ -784,6 +806,20 @@ export const CASES: CaseItem[] = [
     data: "Quiet-scenario hit product",
     result: "Soundproof pod products for indoor quiet scenarios, breaking through a subcategory with hit-product logic",
     services: ["Hit-product co-creation", "Content operations", "Website development"],
+    story: {
+      background:
+        "Soundproof pods started as an engineering product sold mainly to businesses, with almost no consumer presence.",
+      challenge:
+        "Low category awareness — users did not know they needed a quiet space; the high price made pure specifications unconvincing.",
+      actions: [
+        "Reframed the product from soundproof equipment to an indoor quiet-space solution",
+        "Built demand with scenario content and short videos, translating B2B capability into consumer language",
+        "Used the website to capture search and content traffic, closing the loop from interest to inquiry",
+      ],
+      outcome:
+        "Unlocked consumer demand for quiet spaces across offices, homes and livestreaming, proving the hit-product logic in a niche category.",
+      method: "For technical products going consumer, translate the scenario before translating the specs.",
+    },
     image: img("modern acoustic soundproof pod booth in stylish office interior, premium furniture product, minimalist design"),
   },
   {
@@ -795,6 +831,20 @@ export const CASES: CaseItem[] = [
     data: "Health export benchmark",
     result: "Premium nourishment exports — a representative of Chinese goods entering Southeast Asia and global markets",
     services: ["Facebook ads", "Cross-border livestreams", "Private-domain operations"],
+    story: {
+      background:
+        "A premium tonic-food brand under Liby Group with 30 years of history, strong products and supply chain, but almost no overseas awareness.",
+      challenge:
+        "Tonic food has a high cultural barrier; overseas Chinese and local buyers did not understand benefits, usage or trust signals, and platform compliance was complex.",
+      actions: [
+        "Entered through Hong Kong, Macau and Southeast Asian Chinese markets with brand content and trust building",
+        "Combined Facebook media with cross-border livestreaming, validating audiences before scaling",
+        "Used private-domain operations to turn one-time purchases into repeat relationships",
+      ],
+      outcome:
+        "Completed an overseas cold start for premium tonic food and built a repeatable content, livestream and private-domain model — a benchmark for health exports.",
+      method: "For culture-heavy categories, build trust before scale.",
+    },
     image: img("premium chinese nourishment gift boxes elegant packaging, luxury health supplement products, gold and red"),
   },
   {
@@ -817,6 +867,19 @@ export const CASES: CaseItem[] = [
     data: "12M+ in 3 hours",
     result: "A benchmark session combining local Douyin livestream, compliant explanation and short-video traffic",
     services: ["2C livestream", "Douyin operations", "Short-video traffic"],
+    story: {
+      background: "An imported beauty and health brand needed a single session that built both trust and sales.",
+      challenge:
+        "Imported brands lack local trust on Douyin; pure discounting damages the brand; compliance explanations can be dull.",
+      actions: [
+        "Rewrote the livestream script around expert explanation and real experience",
+        "Used short videos for warm-up and the livestream for conversion",
+        "Put compliance messaging upfront to reduce after-sales and platform risk",
+      ],
+      outcome:
+        "12M+ CNY in a three-hour session, creating a benchmark model of short-video traffic, livestream conversion and compliant explanation.",
+      method: "For high-ticket imports, trade professional content for trust, and trust for conversion.",
+    },
     image: img("professional e-commerce live streaming studio with cosmetics products, host presenting beauty products on camera"),
   },
   {
@@ -828,6 +891,20 @@ export const CASES: CaseItem[] = [
     data: "Live-demo selling",
     result: "Category champion for high-flame wok burners, sold through real-scenario live-demo short videos for Chinese social kitchen settings",
     services: ["Hit-product co-creation", "Short-video selling"],
+    story: {
+      background:
+        "A high-power wok burner for Chinese social-kitchen scenarios, clearly differentiated but without a strong category brand.",
+      challenge:
+        "Users lacked a quantified sense of 'high heat'; the product was strong offline but hard to express online.",
+      actions: [
+        "Turned heat into a visible comparison through real-scene testing videos",
+        "Built content around family gatherings and social cooking to own the scenario",
+        "Used livestreaming to close the loop from content to purchase",
+      ],
+      outcome:
+        "Became the category champion for social-kitchen wok burners, with real-test content becoming a reusable sales template.",
+      method: "For experience-led products, turn specifications into visible comparisons.",
+    },
     image: img("powerful chinese commercial wok burner stove, commercial kitchen equipment, flame cooking demonstration"),
   },
   {
@@ -839,6 +916,20 @@ export const CASES: CaseItem[] = [
     data: "B+C dual-track acquisition",
     result: "Eastern-aesthetics high-end entrance doors, short-video seeding plus lead conversion, serving villa and premium residence owners",
     services: ["Content operations", "Private-domain conversion", "Partner recruitment"],
+    story: {
+      background:
+        "A high-end entrance door brand with Eastern aesthetics, strong product but scattered buyers among villa and premium homeowners, with high acquisition cost.",
+      challenge: "High ticket, low frequency and unstable paid ROI; dealers and homeowners need different messages.",
+      actions: [
+        "Built category awareness for Eastern-aesthetic entrance doors through short-form content",
+        "Split content by audience: homeowners see design and cases, dealers see policy and margin",
+        "Used private domain to capture high-intent leads and book showroom visits and measurements",
+      ],
+      outcome:
+        "Achieved dual B2C and B2B acquisition, with short-video content generating continuous leads and higher private-domain conversion.",
+      method:
+        "For high-ticket, low-frequency categories, use content to build category awareness and private domain to carry the decision.",
+    },
     image: img("luxury chinese style entrance door, premium villa front door design, eastern aesthetics architecture"),
   },
   {

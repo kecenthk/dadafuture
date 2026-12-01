@@ -62,6 +62,11 @@ export default async function Footer({ locale }: { locale: Locale }) {
                 {c.why}
               </Link>
             </li>
+            <li>
+              <Link href={href("/compare")} className="transition hover:text-amber-400">
+                {c.compare}
+              </Link>
+            </li>
           </ul>
         </div>
         <div>
