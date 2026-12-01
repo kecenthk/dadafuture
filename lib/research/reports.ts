@@ -16,6 +16,18 @@ export type ResearchReport = {
 
 export const REPORTS: ResearchReport[] = [
   {
+    slug: "fishing-float-overseas",
+    title: "浮漂工厂出海调研与增长方案",
+    summary:
+      "全球浮漂市场 2025 年约 4.5 亿美元、年增 3.5%，复购快于增速。报告按浮钓文化给八区域分层，判断欧洲（巴尔杉木）为 P0、日本（芦苇）为 P1，并拆解 REACH 铅限制、Lacey 申报与电子漂锂电池三类合规卡点。",
+    kind: "市场进入",
+    category: "渔具户外",
+    regions: ["欧洲", "日本", "全球"],
+    tags: ["浮漂", "渔具", "私标", "合规"],
+    publishedAt: "2026-11-30",
+    highlights: ["欧洲 P0 · 日本 P1", "五材质对应五市场", "REACH · Lacey · 电池"],
+  },
+  {
     slug: "mattress-factory-overseas",
     title: "手工床垫工厂出海调研",
     summary:

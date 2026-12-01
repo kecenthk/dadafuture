@@ -6,7 +6,7 @@ import type { HomeCopy } from "../zh/home";
 
 export const homeCopy: HomeCopy = {
   hero: {
-    badge: "Brand incubator · 17 years of hands-on marketing · 50+ incubated and signed IPs · 9+ platforms covered",
+    badge: "Going-global service provider · 17 years of hands-on marketing · 50+ incubated and signed IPs · 9+ platforms covered",
     heroAlt: "The DADAFUTURE company entrance",
     promiseSuffix:
       " — helping manufacturing brands upgrade as they go global, covering new technology, new materials, new energy and smart manufacturing.",

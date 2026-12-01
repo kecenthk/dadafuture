@@ -67,7 +67,7 @@ export const solutionsCopy: SolutionsCopy = {
 export const solutionDetailCopy: SolutionDetailCopy = {
   metaTitleSuffix: "Overseas Growth Solutions | Product · Channel · Content · Conversion",
   metaDescriptionTemplate:
-    "{name} ({scope}) overseas growth solution: {intro}DADAFUTURE — your factory's overseas super marketing partner, from product selection and channels to content and conversion.",
+    "{name} ({scope}) overseas growth solution: {intro}DADAFUTURE — a going-global service provider and super marketing partner for factory exports, helping Chinese manufacturing and Chinese brands reach the world, from product selection and channels to content and conversion.",
   heroTitleSuffix: " Goes Global",
   parent: "Solutions",
   pain: "Industry Pain Points",

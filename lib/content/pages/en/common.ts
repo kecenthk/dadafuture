@@ -57,6 +57,8 @@ export const commonCopy = {
     solutionsTitle: "Four Tracks",
     solutionsLink: "{name} Going Global ({scope})",
     servicesTitle: "Core Services",
+    pricing: "Pricing & Engagement",
+    why: "Why DADAFUTURE",
     contactTitle: "Contact Us",
     contactPerson: "Business contact",
     wechatTip: "Same number on WeChat — mention “growth plan” for priority handling",
@@ -139,17 +141,18 @@ export const commonCopy = {
     privacyNoteSuffix: " will follow up; your information is used only for business contact.",
   },
   site: {
-    defaultTitle: "Super Marketing Partner for Factory Exports | DADAFUTURE",
+    defaultTitle: "Going-Global Service Provider · Factory Export Super Marketing Partner | DADAFUTURE",
     defaultDescription:
-      "Super marketing partner for B2B factories going global: AI websites, SEO/GEO, nine-platform ads and hit-product co-creation. Book a free growth diagnosis.",
+      "DADAFUTURE is a going-global service provider and super marketing partner for factory exports, helping Chinese manufacturing and Chinese brands reach the world with AI websites, SEO/GEO, nine-platform ads and hit-product co-creation. Book a free diagnosis.",
     titleTemplate: "%s | DADAFUTURE",
     keywords: [
+      "going-global service provider",
       "factory export",
+      "super marketing partner",
       "B2B foreign trade website",
-      "overseas marketing",
-      "brand going global",
+      "Chinese brands going global",
     ],
-    ogTitle: "DADAFUTURE | B2B Factory Overseas Super Marketing Partner",
+    ogTitle: "DADAFUTURE | Going-Global Service Provider · Factory Export Super Marketing Partner",
     siteName: "DADAFUTURE",
   },
   notFound: {

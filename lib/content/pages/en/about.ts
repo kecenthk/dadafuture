@@ -6,15 +6,15 @@ import type { AboutCopy } from "../zh/about";
 
 export const aboutCopy: AboutCopy = {
   meta: {
-    title: "About DADAFUTURE | Factory Export Growth Team & Results",
+    title: "About DADAFUTURE | Going-Global Service Provider & Factory Export Super Marketing Partner",
     description:
-      "Brand incubator and super marketing partner for factories going global: 50+ signed IPs, 5B+ CNY co-created revenue, 30+ years export experience. Book a diagnosis.",
+      "DADAFUTURE is a going-global service provider for B2B factories, helping Chinese manufacturing and Chinese brands reach the world with a dual-wheel model of IP commercialization and hit-product co-creation: 50+ signed IPs, ¥5B+ co-created revenue, 30+ years of export experience. Book a diagnosis.",
   },
   hero: {
     title: "About DADAFUTURE",
-    subtitle: "Brand incubator · Super marketing partner for factories going global",
+    subtitle: "Going-global service provider · Super marketing partner for factory exports · Helping Chinese manufacturing and Chinese brands reach the world",
     description:
-      "Build together, build the future. We don't sell one-off traffic — we deliver end-to-end growth. Driven by the dual wheels of “IP commercialization × hit-product co-creation”, we turn good factory products into category champions: covering health & wellness, beauty & personal care and home & building plus the global growth track, serving factories in new technology, new materials, new energy and smart manufacturing.",
+      "Build together, build the future. We don't sell one-off traffic — we deliver end-to-end growth. Driven by the dual wheels of “IP commercialization × hit-product co-creation”, we help Chinese manufacturing and Chinese brands reach the world and turn good factory products into category champions: covering health & wellness, beauty & personal care and home & building plus the global growth track, serving factories in new technology, new materials, new energy and smart manufacturing.",
     imageAlt: "DADAFUTURE team strategy meeting",
   },
   office: {

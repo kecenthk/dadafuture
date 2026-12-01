@@ -24,7 +24,7 @@ export default async function Footer({ locale }: { locale: Locale }) {
             <span className="text-lg font-bold text-white">{BRAND.name}</span>
           </div>
           <p className="mt-4 text-sm leading-relaxed">
-            {BRAND.positioning}。{BRAND.slogan}——{BRAND.promise}。
+            {BRAND.positioning} · {BRAND.mission}。{BRAND.slogan}，{BRAND.promise}。
           </p>
         </div>
         <div>
@@ -52,6 +52,16 @@ export default async function Footer({ locale }: { locale: Locale }) {
                 </Link>
               </li>
             ))}
+            <li>
+              <Link href={href("/pricing")} className="font-medium text-white transition hover:text-amber-400">
+                {c.pricing}
+              </Link>
+            </li>
+            <li>
+              <Link href={href("/why")} className="transition hover:text-amber-400">
+                {c.why}
+              </Link>
+            </li>
           </ul>
         </div>
         <div>

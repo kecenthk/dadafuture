@@ -25,6 +25,32 @@ export default async function AboutPage() {
   const copy = (await getPages()).about;
   const { BRAND, TEAM, FOUR_EMPHASES, INDUSTRY_LEADS, ADVISORS, DUAL_WHEEL } = data;
 
+  const SITE = "https://www.dadafuture.com";
+
+  const people = [
+    ...TEAM.map((t) => ({ name: t.name, role: t.role, desc: t.bio, image: t.image })),
+    ...INDUSTRY_LEADS.map((t) => ({ name: t.name, role: t.role, desc: t.desc, image: t.image })),
+    ...ADVISORS.map((t) => ({ name: t.name, role: t.role, desc: t.duty, image: undefined })),
+  ];
+
+  const peopleJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: locale === "en" ? "DADAFUTURE team and advisors" : "搭搭未来团队与顾问",
+    itemListElement: people.map((p, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      item: {
+        "@type": "Person",
+        name: p.name,
+        jobTitle: p.role,
+        description: p.desc,
+        worksFor: { "@id": `${SITE}/#organization` },
+        ...(p.image ? { image: `${SITE}${p.image}` } : {}),
+      },
+    })),
+  };
+
   const founder = TEAM[0];
   const coreTeam = [
     ...TEAM.filter((t) => t.name === BRAND.contactName),
@@ -33,6 +59,10 @@ export default async function AboutPage() {
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(peopleJsonLd) }}
+      />
       <PageHero
         title={copy.hero.title}
         subtitle={copy.hero.subtitle}

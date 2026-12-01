@@ -13,6 +13,8 @@ import { LOCALES, localizePath } from "@/lib/i18n/config";
 
 const SOLUTION_SLUGS = ["home", "beauty", "health", "industry"];
 
+const SITE = "https://www.dadafuture.com";
+
 export function generateStaticParams() {
   return LOCALES.flatMap((lang) => SOLUTION_SLUGS.map((slug) => ({ lang, slug })));
 }
@@ -49,8 +51,27 @@ export default async function SolutionDetailPage({
   const s = data.SOLUTIONS.find((item) => item.slug === slug);
   if (!s) notFound();
 
+  const solutionJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: `${s.name}${copy.heroTitleSuffix}`,
+    serviceType: s.scope,
+    description: s.intro,
+    provider: { "@id": `${SITE}/#organization` },
+    areaServed: ["CN", "US", "EU", "SEA", "HK"],
+    audience: {
+      "@type": "BusinessAudience",
+      name: locale === "en" ? "Chinese manufacturers going global" : "中国制造工厂",
+    },
+    url: `${SITE}${href(`/solutions/${s.slug}`)}`,
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(solutionJsonLd) }}
+      />
       <PageHero
         title={`${s.name}${copy.heroTitleSuffix}`}
         subtitle={s.scope}

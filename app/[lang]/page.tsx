@@ -38,6 +38,7 @@ function Hero({ copy, data, href }: SectionProps) {
             {BRAND.slogan}
           </h1>
           <p className="mt-4 text-xl font-bold text-brand-700 md:text-3xl">{BRAND.positioning}</p>
+          <p className="mt-3 text-base font-semibold text-amber-700 md:text-2xl">{BRAND.mission}</p>
           <p className="mt-4 max-w-2xl text-sm leading-relaxed text-sub md:text-lg">
             {BRAND.promise}
             {copy.hero.promiseSuffix}

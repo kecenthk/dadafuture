@@ -4,7 +4,14 @@ import { LOCALES, localizePath } from "@/lib/i18n/config";
 import { REPORTS, reportHref } from "@/lib/research/reports";
 
 const BASE = "https://www.dadafuture.com";
-const LAST_MODIFIED = "2026-11-14";
+const LAST_MODIFIED = "2026-12-01";
+
+const NEWS_LANGUAGES: Record<string, string> = {
+  "zh-CN": `${BASE}/news/overseas-ai-marketing-solution.html`,
+  "zh-HK": `${BASE}/news/overseas-ai-marketing-solution-hk.html`,
+  en: `${BASE}/news/overseas-ai-marketing-solution-en.html`,
+  "x-default": `${BASE}/news/overseas-ai-marketing-solution.html`,
+};
 
 type Entry = {
   path: string;
@@ -33,6 +40,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/", priority: 1, changeFrequency: "weekly" },
     { path: "/solutions", priority: 0.9, changeFrequency: "weekly" },
     { path: "/services", priority: 0.9, changeFrequency: "weekly" },
+    { path: "/pricing", priority: 0.9, changeFrequency: "monthly" },
+    { path: "/why", priority: 0.8, changeFrequency: "monthly" },
     { path: "/cases", priority: 0.9, changeFrequency: "weekly" },
     { path: "/about", priority: 0.8, changeFrequency: "monthly" },
     { path: "/training", priority: 0.8, changeFrequency: "monthly" },
@@ -71,6 +80,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: r.publishedAt,
       changeFrequency: "monthly" as const,
       priority: 0.6,
+    })),
+    ...["", "-hk", "-en"].map((suffix) => ({
+      url: `${BASE}/news/overseas-ai-marketing-solution${suffix}.html`,
+      lastModified: "2026-11-27",
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+      alternates: { languages: NEWS_LANGUAGES },
     })),
   ];
 }

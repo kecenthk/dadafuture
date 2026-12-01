@@ -19,6 +19,8 @@ const pairs = [
   ["lib/content/pages/zh/contact.ts", "lib/content/pages/hk/contact.ts"],
   ["lib/content/pages/zh/news.ts", "lib/content/pages/hk/news.ts"],
   ["lib/content/pages/zh/services.ts", "lib/content/pages/hk/services.ts"],
+  ["lib/content/pages/zh/pricing.ts", "lib/content/pages/hk/pricing.ts"],
+  ["lib/content/pages/zh/why.ts", "lib/content/pages/hk/why.ts"],
   ["lib/content/pages/zh/service-detail.ts", "lib/content/pages/hk/service-detail.ts"],
   ["lib/content/pages/zh/solutions.ts", "lib/content/pages/hk/solutions.ts"],
   ["lib/content/pages/zh/training.ts", "lib/content/pages/hk/training.ts"],
@@ -34,6 +36,11 @@ for (const [from, to] of pairs) {
   let text = fs.readFileSync(srcPath, "utf8");
   text = text.replace(/from "\.\/images"/g, 'from "@/lib/images"');
   text = convert(text);
+  // 新闻稿静态详情页为繁中独立版本，链接改指 -hk
+  text = text.replaceAll(
+    "/news/overseas-ai-marketing-solution.html",
+    "/news/overseas-ai-marketing-solution-hk.html",
+  );
   const header = "/* 本文件由 scripts/gen-hk.mjs 自动生成，请勿手改。 */\n\n";
   const outPath = path.join(root, to);
   fs.mkdirSync(path.dirname(outPath), { recursive: true });

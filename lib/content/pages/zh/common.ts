@@ -58,6 +58,8 @@ export const commonCopy = {
     solutionsTitle: "四大赛道",
     solutionsLink: "{name}出海（{scope}）",
     servicesTitle: "核心服务",
+    pricing: "价格与合作方式",
+    why: "为什么是搭搭未来",
     contactTitle: "联系我们",
     contactPerson: "业务联系",
     wechatTip: "微信同号，备注「出海方案」优先通过",
@@ -134,12 +136,12 @@ export const commonCopy = {
     privacyNoteSuffix: "跟进，信息仅用于业务联系。",
   },
   site: {
-    defaultTitle: "工厂出海超级营销合伙人｜AI 独立站 + SEO/GEO + 九大平台投放｜搭搭未来 DADAFUTURE",
+    defaultTitle: "出海服务商 · 工厂出海超级营销合伙人｜助力中国品牌走向世界｜搭搭未来",
     defaultDescription:
-      "搭搭未来｜B2B 工厂出海超级营销合伙人：AI 独立站 + SEO/GEO + 九大平台投放 + 爆款共创。第 3 期「出海 + AI」实战沙龙 12 月 17 日开讲。",
+      "搭搭未来｜出海服务商 · 工厂出海超级营销合伙人，助力中国制造、中国品牌走向世界，提供 AI 独立站 + SEO/GEO + 九大平台投放 + 爆款共创。第 3 期「出海 + AI」实战沙龙 12 月 17 日开讲。",
     titleTemplate: "%s｜搭搭未来 DADAFUTURE",
-    keywords: ["工厂出海", "B2B 外贸独立站", "海外营销", "品牌出海"],
-    ogTitle: "搭搭未来｜B2B 工厂出海超级营销合伙人",
+    keywords: ["出海服务商", "工厂出海", "超级营销合伙人", "B2B 外贸独立站", "中国品牌出海"],
+    ogTitle: "搭搭未来｜出海服务商 · 工厂出海超级营销合伙人 · 助力中国制造、中国品牌走向世界",
     siteName: "搭搭未来 DADAFUTURE",
   },
   notFound: {

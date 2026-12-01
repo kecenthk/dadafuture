@@ -30,6 +30,8 @@ const SERVICES_SLUGS = [
   "partnership",
 ];
 
+const SITE = "https://www.dadafuture.com";
+
 export async function generateMetadata({
   params,
 }: PageProps<"/[lang]/services/[slug]">): Promise<Metadata> {
@@ -63,8 +65,42 @@ export default async function ServiceDetailPage({
 
   const others = data.SERVICES.filter((s) => s.slug !== service.slug).slice(0, 3);
 
+  const planPrices =
+    service.slug === "website"
+      ? data.PLANS.map((p) => Number(p.price.replace(/[^0-9]/g, ""))).filter((n) => n > 0)
+      : [];
+
+  const serviceJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: service.name,
+    serviceType: service.short,
+    description: service.intro.join(" "),
+    provider: { "@id": `${SITE}/#organization` },
+    areaServed: ["CN", "US", "EU", "SEA", "HK"],
+    audience: {
+      "@type": "BusinessAudience",
+      name: locale === "en" ? "Chinese manufacturers and brands" : "中国制造工厂与品牌",
+    },
+    url: `${SITE}${href(`/services/${service.slug}`)}`,
+    ...(planPrices.length
+      ? {
+          offers: {
+            "@type": "AggregateOffer",
+            priceCurrency: "CNY",
+            lowPrice: String(Math.min(...planPrices)),
+            highPrice: String(Math.max(...planPrices)),
+          },
+        }
+      : {}),
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }}
+      />
       <PageHero
         title={service.name}
         subtitle={service.slogan}
@@ -83,6 +119,31 @@ export default async function ServiceDetailPage({
                     {p}
                   </p>
                 ))}
+              </div>
+
+              <div className="mt-6 grid gap-4 sm:grid-cols-2">
+                <div className="rounded-[14px] bg-white p-5 ring-1 ring-line">
+                  <h3 className="font-bold text-brand-900">{copy.fitTitle}</h3>
+                  <ul className="mt-3 space-y-2">
+                    {copy.fit.map((f) => (
+                      <li key={f} className="flex items-start gap-2 text-sm leading-relaxed text-sub">
+                        <BadgeCheck className="mt-0.5 h-4 w-4 shrink-0 text-leaf-600" />
+                        {f}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+                <div className="rounded-[14px] bg-white p-5 ring-1 ring-line">
+                  <h3 className="font-bold text-brand-900">{copy.notFitTitle}</h3>
+                  <ul className="mt-3 space-y-2">
+                    {copy.notFit.map((f) => (
+                      <li key={f} className="flex items-start gap-2 text-sm leading-relaxed text-sub">
+                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-red-400" />
+                        {f}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               </div>
 
               <div className="mt-6 grid gap-4 sm:grid-cols-2">

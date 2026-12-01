@@ -72,7 +72,7 @@ export type SolutionsCopy = typeof solutionsCopy;
 export const solutionDetailCopy = {
   metaTitleSuffix: "出海解決方案｜選品 · 渠道 · 內容 · 轉化全鏈路",
   metaDescriptionTemplate:
-    "{name}（{scope}）出海解決方案：{intro}搭搭未來——工廠出海超級營銷合夥人，從選品、渠道到內容與轉化的全鏈路陪跑。",
+    "{name}（{scope}）出海解決方案：{intro}搭搭未來——出海服務商 · 工廠出海超級營銷合夥人，助力中國製造、中國品牌走向世界，從選品、渠道到內容與轉化的全鏈路陪跑。",
   heroTitleSuffix: "出海",
   parent: "解決方案",
   pain: "賽道痛點",

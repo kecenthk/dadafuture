@@ -6,6 +6,8 @@ import { casesCopy as zhCases } from "./zh/cases";
 import { contactCopy as zhContact } from "./zh/contact";
 import { newsCopy as zhNews } from "./zh/news";
 import { servicesCopy as zhServices } from "./zh/services";
+import { pricingCopy as zhPricing } from "./zh/pricing";
+import { whyCopy as zhWhy } from "./zh/why";
 import { serviceDetailCopy as zhServiceDetail } from "./zh/service-detail";
 import { solutionsCopy as zhSolutions, solutionDetailCopy as zhSolutionDetail } from "./zh/solutions";
 import { trainingCopy as zhTraining } from "./zh/training";
@@ -18,6 +20,8 @@ import { casesCopy as hkCases } from "./hk/cases";
 import { contactCopy as hkContact } from "./hk/contact";
 import { newsCopy as hkNews } from "./hk/news";
 import { servicesCopy as hkServices } from "./hk/services";
+import { pricingCopy as hkPricing } from "./hk/pricing";
+import { whyCopy as hkWhy } from "./hk/why";
 import { serviceDetailCopy as hkServiceDetail } from "./hk/service-detail";
 import { solutionsCopy as hkSolutions, solutionDetailCopy as hkSolutionDetail } from "./hk/solutions";
 import { trainingCopy as hkTraining } from "./hk/training";
@@ -30,6 +34,8 @@ import { casesCopy as enCases } from "./en/cases";
 import { contactCopy as enContact } from "./en/contact";
 import { newsCopy as enNews } from "./en/news";
 import { servicesCopy as enServices } from "./en/services";
+import { pricingCopy as enPricing } from "./en/pricing";
+import { whyCopy as enWhy } from "./en/why";
 import { serviceDetailCopy as enServiceDetail } from "./en/service-detail";
 import { solutionsCopy as enSolutions, solutionDetailCopy as enSolutionDetail } from "./en/solutions";
 import { trainingCopy as enTraining } from "./en/training";
@@ -44,6 +50,8 @@ const copies = {
     contact: zhContact,
     news: zhNews,
     services: zhServices,
+    pricing: zhPricing,
+    why: zhWhy,
     serviceDetail: zhServiceDetail,
     solutions: zhSolutions,
     solutionDetail: zhSolutionDetail,
@@ -59,6 +67,8 @@ const copies = {
     contact: hkContact,
     news: hkNews,
     services: hkServices,
+    pricing: hkPricing,
+    why: hkWhy,
     serviceDetail: hkServiceDetail,
     solutions: hkSolutions,
     solutionDetail: hkSolutionDetail,
@@ -74,6 +84,8 @@ const copies = {
     contact: enContact,
     news: enNews,
     services: enServices,
+    pricing: enPricing,
+    why: enWhy,
     serviceDetail: enServiceDetail,
     solutions: enSolutions,
     solutionDetail: enSolutionDetail,

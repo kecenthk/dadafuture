@@ -86,16 +86,45 @@ export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
     publisher: { "@type": "Organization", name: copy.site.siteName, url: SITE_URL },
   };
 
+  const knowsAbout =
+    locale === "en"
+      ? [
+          "factory go-to-market",
+          "hit product co-creation",
+          "B2B website development",
+          "SEO and GEO",
+          "cross-border advertising",
+          "LinkedIn lead generation",
+          "AI marketing workflow",
+        ]
+      : [
+          "工厂出海",
+          "爆品共创",
+          "外贸独立站建设",
+          "SEO / GEO",
+          "跨境广告投放",
+          "LinkedIn 主动开发",
+          "AI 营销工作流",
+        ];
+
   const organizationJsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": `${SITE_URL}/#organization`,
     name: copy.site.siteName,
+    alternateName: "DADAFUTURE",
     url: SITE_URL,
     logo: `${SITE_URL}/brand/icon.png`,
     email: "contact@dadafuture.com",
     slogan: data.BRAND.slogan,
-    description: `${data.BRAND.positioning} — ${data.BRAND.promise}`,
+    description: `${data.BRAND.positioning} · ${data.BRAND.mission}. ${data.BRAND.promise}.`,
     telephone: "+86-137-2672-4687",
+    sameAs: [SITE_URL],
+    founder: data.TEAM[0]
+      ? { "@type": "Person", name: data.TEAM[0].name, jobTitle: data.TEAM[0].role }
+      : undefined,
+    knowsAbout,
+    areaServed: ["CN", "US", "EU", "SEA", "HK"],
     address: {
       "@type": "PostalAddress",
       streetAddress: "江夏流铁岗路 12 号，白云区黄石街",

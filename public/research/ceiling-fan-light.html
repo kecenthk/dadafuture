@@ -198,8 +198,271 @@ footer .fin{margin-top:20px;font-family:var(--mono);font-size:10.5px;letter-spac
   .qa{grid-template-columns:32px minmax(0,1fr);gap:10px}
 }
 </style>
+<style>
+/* ==== 站点头尾：与主站版头 / 版尾一致 ==== */
+/* 新闻详情页通用版头 / 版尾 —— 与主站视觉统一 */
+.site-hd {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #fff;
+  border-bottom: 1px solid #e5ebec;
+  font-family: "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", system-ui, sans-serif;
+}
+.site-hd .in {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 26px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  position: relative;
+}
+.site-hd .brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #16323a;
+  flex-shrink: 0;
+}
+.site-hd .brand:hover { text-decoration: none; }
+.site-hd .brand img {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  object-fit: contain;
+  display: block;
+}
+.site-hd .brand b {
+  display: block;
+  font-size: 16px;
+  line-height: 1.15;
+  font-weight: 700;
+  color: #16323a;
+}
+.site-hd .brand .sub {
+  display: block;
+  margin-top: 2px;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  color: #576b73;
+  font-weight: 400;
+}
+.site-hd nav {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.site-hd nav a {
+  padding: 8px 9px;
+  font-size: 13.5px;
+  line-height: 1.2;
+  font-weight: 500;
+  color: #16323a;
+  border-bottom: 2px solid transparent;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.site-hd nav a:hover {
+  color: #008090;
+  border-color: #b8dfe4;
+  text-decoration: none;
+}
+.site-hd nav a.on {
+  color: #008090;
+  border-color: #008090;
+}
+.site-hd nav a.cta {
+  margin-left: 8px;
+  padding: 9px 16px;
+  background: #e0a020;
+  color: #003d45;
+  border: 0;
+  border-radius: 10px;
+  font-weight: 600;
+}
+.site-hd nav a.cta:hover { background: #f0c04a; }
+.site-hd .burger {
+  display: none;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #e5ebec;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #16323a;
+  font-size: 20px;
+  line-height: 1;
+  user-select: none;
+}
+.site-hd .burger::before { content: "\2630"; }
+#site-nav-toggle { display: none; }
+#site-nav-toggle:checked ~ .in .burger::before { content: "\2715"; }
+
+@media (max-width: 1020px) {
+  .site-hd nav {
+    display: none;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 64px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 8px 16px 16px;
+    background: #fff;
+    border-bottom: 1px solid #e5ebec;
+    box-shadow: 0 12px 24px rgba(0, 61, 69, 0.08);
+  }
+  #site-nav-toggle:checked ~ .in nav { display: flex; }
+  .site-hd nav a {
+    padding: 11px 10px;
+    border-bottom: 0;
+    border-radius: 10px;
+  }
+  .site-hd nav a.on { background: #dff3f6; }
+  .site-hd nav a.cta {
+    margin: 8px 0 0;
+    text-align: center;
+  }
+  .site-hd .burger { display: flex; }
+}
+
+/* Footer */
+.site-ft {
+  margin-top: 56px;
+  background: #003d45;
+  color: rgba(255, 255, 255, 0.72);
+  font-family: "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", system-ui, sans-serif;
+}
+.site-ft .in {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 48px 26px;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1.1fr;
+  gap: 32px;
+}
+.site-ft h3 {
+  margin: 0 0 14px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #fff;
+}
+.site-ft ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.site-ft li {
+  margin: 0 0 9px;
+  font-size: 13px;
+  line-height: 1.65;
+}
+.site-ft a {
+  color: rgba(255, 255, 255, 0.72);
+  text-decoration: none;
+}
+.site-ft a:hover {
+  color: #f0c04a;
+  text-decoration: none;
+}
+.site-ft p {
+  margin: 0 0 10px;
+  font-size: 13px;
+  line-height: 1.75;
+}
+.site-ft .b-p {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.site-ft .b-p img {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: #fff;
+  object-fit: contain;
+  display: block;
+}
+.site-ft .b-p b {
+  font-size: 16px;
+  color: #fff;
+}
+.site-ft .desc { color: rgba(255, 255, 255, 0.72); }
+.site-ft .amber {
+  color: #f0c04a;
+  font-weight: 600;
+}
+.site-ft .bar {
+  background: #00323a;
+  padding: 16px 20px;
+  text-align: center;
+  font-size: 11.5px;
+  line-height: 1.9;
+  color: rgba(255, 255, 255, 0.6);
+}
+.site-ft .bar p { margin: 0; }
+.site-ft .bar a,
+.site-ft .bar span {
+  display: inline-block;
+  margin: 0 7px;
+  color: rgba(255, 255, 255, 0.68);
+}
+.site-ft .bar a:hover { color: #f0c04a; }
+
+@media (max-width: 900px) {
+  .site-ft .in { grid-template-columns: 1fr 1fr; gap: 28px; }
+}
+@media (max-width: 560px) {
+  .site-ft { margin-top: 40px; }
+  .site-ft .in { grid-template-columns: 1fr; gap: 26px; padding: 36px 20px; }
+}
+
+/* ---- 调研报告页适配：版心与报告正文对齐 ---- */
+.site-hd .in{max-width:1200px}
+.site-ft{margin-top:0}
+footer.site-ft{margin-top:0;padding:0;background:#003d45;color:rgba(255,255,255,.72);font-size:13px;line-height:1.65}
+footer.site-ft .in{max-width:1200px}
+footer.site-ft a{color:rgba(255,255,255,.72)}
+footer.site-ft ul li{padding-left:0;margin-bottom:9px;font-size:13px}
+footer.site-ft ul li:before{display:none}
+footer.site-ft .bar{background:#00323a}
+footer.site-ft h3{margin:0 0 14px;font-size:13px}
+footer.site-ft p{margin:0 0 10px}
+nav.toc{top:88px}
+section{scroll-margin-top:84px}
+</style>
 </head>
 <body>
+<header class="site-hd">
+  <input type="checkbox" id="site-nav-toggle" aria-label="打开菜单">
+  <div class="in">
+    <a class="brand" href="/" aria-label="搭搭未来首页">
+      <img src="/brand/logo.png" alt="搭搭未来 DADAFUTURE 品牌标识">
+      <span><b>搭搭未来</b><span class="sub">DADAFUTURE · 一起搭、搭未来</span></span>
+    </a>
+    <nav aria-label="主导航">
+      <a href="/">首页</a>
+      <a href="/solutions">解决方案</a>
+      <a href="/services">服务产品</a>
+      <a href="/cases">案例中心</a>
+      <a href="/research" class="on">市场调研</a>
+      <a href="/about">关于我们</a>
+      <a href="/training">培训赋能</a>
+      <a href="/news">新闻动态</a>
+      <a class="cta" href="/contact">免费获取出海方案</a>
+    </nav>
+    <label class="burger" for="site-nav-toggle" aria-label="打开菜单"></label>
+  </div>
+</header>
+
 
 <header class="hero">
   <div class="wrap">
@@ -1032,6 +1295,55 @@ footer .fin{margin-top:20px;font-family:var(--mono);font-size:10.5px;letter-spac
     <div class="fin">DADAFUTURE · B2B OVERSEAS RESEARCH · 2026</div>
   </div>
 </footer>
+<footer class="site-ft">
+  <div class="in">
+    <div>
+      <div class="b-p"><img src="/brand/logo.png" alt="搭搭未来 DADAFUTURE"><b>搭搭未来</b></div>
+      <p class="desc">出海服务商 · 工厂出海超级营销合伙人 · 助力中国制造，中国品牌，走向世界。一起搭、搭未来，不卖一次性流量，只做全链路增长。</p>
+    </div>
+    <div>
+      <h3>四大赛道</h3>
+      <ul>
+        <li><a href="/solutions/home">大家居出海（建材 / 家居 / 照明 / 机械）</a></li>
+        <li><a href="/solutions/beauty">大美丽出海（美妆 / 个护 / 包装）</a></li>
+        <li><a href="/solutions/health">大健康出海（保健品 / 器械）</a></li>
+        <li><a href="/solutions/industry">产业升级出海（科技出海 / 数字化全球化）</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>核心服务</h3>
+      <ul>
+        <li><a href="/services/hit-product">爆款共创</a></li>
+        <li><a href="/services/website">WordPress / Shopify 独立站建站</a></li>
+        <li><a href="/services/seo-geo">站内 + 站外 SEO/GEO 运营</a></li>
+        <li><a href="/services/ads">广告投放（九大平台）</a></li>
+        <li><a href="/services/social">内容运营与社媒矩阵</a></li>
+        <li><a href="/services/linkedin">LinkedIn 主动开发</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系我们</h3>
+      <ul>
+        <li>业务联系：十月 · 项目负责 <span class="amber">137 2672 4687</span></li>
+        <li>微信同号，备注「出海方案」优先通过</li>
+        <li><a class="amber" href="/contact">免费获取出海方案 →</a></li>
+        <li>广州共生电子商务有限公司</li>
+        <li>广东省广州市白云区黄石街江夏流铁岗路12号</li>
+      </ul>
+    </div>
+  </div>
+  <div class="bar">
+    <p>© 2026 搭搭未来 DADAFUTURE · 一起搭、搭未来 · 工厂出海 / 外贸独立站 / SEO / GEO / 海外营销</p>
+    <p>
+      <a href="/privacy">隐私政策</a><a href="/terms">服务条款</a><a href="/research">市场调研</a>
+      <span>业务联系：137 2672 4687</span>
+      <a href="mailto:contact@dadafuture.com">contact@dadafuture.com</a>
+      <span>地址：广东省广州市白云区黄石街江夏流铁岗路12号</span>
+      <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">粤ICP备2026191728号</a>
+    </p>
+  </div>
+</footer>
+
 
 <script>
 /* inlined: assets/echarts.min.js */

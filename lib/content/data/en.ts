@@ -11,7 +11,8 @@ export const BRAND = {
   name: "DADAFUTURE",
   en: "DADAFUTURE",
   slogan: "Build together, build the future",
-  positioning: "Super marketing partner for B2B factories going global",
+  positioning: "Going-global service provider · Super marketing partner for factory exports",
+  mission: "Helping Chinese manufacturing and Chinese brands reach the world",
   promise: "No one-off traffic — end-to-end growth only",
   contactName: "Shiyue",
   contactTitle: "Project Lead",
@@ -1119,6 +1120,66 @@ export const FAQS = [
     q: "How do you charge for your services?",
     a: "We charge service and full-package fees only. Ad spend goes directly to the platforms and clients manage their own accounts, fully transparent.",
   },
+  {
+    q: "Who is on your team?",
+    a: "Founder Qiang Ge, MSc from South China University of Technology with 17 years in hands-on marketing; co-founder Cola Ge, ex-Tencent engineer with 10+ years in cross-border e-commerce, leading AI websites and full-funnel acquisition; co-founder Shiyue, MBA with 20+ years in foreign trade, operations and private-domain conversion; partner Xue Jie with 15 years in digital marketing across Facebook, Instagram and TikTok; sales champion Coco, who grew a noise-cancelling earplug line to 150M+ CNY a year; export advisor Yiming; and industry leads Qiqi (health), Xiaofeng (beauty) and Dabing (home and building).",
+  },
+  {
+    q: "Where are you based? Can we visit?",
+    a: "We are based in Baiyun District, Guangzhou — No. 12 Liutiegang Road, Jiangxia, Huangshi Street. You can book an on-site meeting at our office or join an online meeting. We recommend sharing product and target-market information first so the meeting starts with a diagnosis.",
+  },
+  {
+    q: "What cases have you delivered?",
+    a: "Hong Kong Kai Tai (premium tonic food going global), Xingwei Ceramics (ceramic-metal composite structural parts), Yinsike soundproof cabins, Jianshan entrance doors and the Dong Taitai brand livestream (12M+ CNY in three hours), among others. Some client names are anonymized under confidentiality agreements.",
+  },
+  {
+    q: "How long does a website take to launch?",
+    a: "A standard 8-page marketing site goes live in about 4–6 weeks once materials are ready, including five languages, on-page SEO/GEO, inquiry forms and CRM integration. Complex categories or additional languages take longer.",
+  },
+  {
+    q: "How soon do SEO/GEO results show?",
+    a: "The business-edition standard is initial results within 90 days, with the first batch of keywords reaching Google's first page. The service term runs 365 days from keyword qualification; media services sync data weekly and review monthly.",
+  },
+  {
+    q: "What is GEO, and how does it relate to SEO?",
+    a: "GEO is about getting your brand into AI-generated answers and citations. SEO is the foundation, AEO is the writing format, and all three share the same content assets. We do not sell GEO alone — on-page structure, content and third-party distribution are delivered together.",
+  },
+  {
+    q: "What exactly does AI do in your services?",
+    a: "AI is used in product analysis, content production, media optimization, inquiry follow-up and performance review. The sequence is exports + AI: understand the export business and channels first, then use AI to amplify efficiency — not the other way around.",
+  },
+  {
+    q: "Who owns the website, ad accounts and data?",
+    a: "The website, ad accounts, content and data belong to the factory. Ad spend goes directly to the platforms and clients manage their own accounts; we charge service fees only.",
+  },
+  {
+    q: "Do you offer exclusivity?",
+    a: "Yes. We offer category exclusivity covering the engagement period plus 12 months after it ends, to avoid competition within the same niche.",
+  },
+  {
+    q: "Can we exit if the cooperation is not working?",
+    a: "Yes. We use a two-way exit mechanism with monthly billing for incubation. Delivered work is settled per contract and fees for undelivered work are not charged.",
+  },
+  {
+    q: "Which industries have you served?",
+    a: "Health, beauty, home and building, plus new technology, new materials, new energy and smart manufacturing. Each category has its own playbook and content strategy.",
+  },
+  {
+    q: "Which overseas markets do you focus on?",
+    a: "North America, Europe, Southeast Asia, the Middle East, Hong Kong and global Chinese markets. We choose primary markets by category and product competitiveness rather than spreading across the globe.",
+  },
+  {
+    q: "Which languages do you support?",
+    a: "Websites support multiple languages with five included as standard. This site offers Simplified Chinese, Traditional Chinese and English, and can be extended for target markets.",
+  },
+  {
+    q: "How do we pay?",
+    a: "Annual subscriptions are paid annually, incubation monthly, and project work by stage. Payment is by bank transfer with a signed contract and invoice.",
+  },
+  {
+    q: "Can we start with a small pilot?",
+    a: "Yes. Start with an L0 category opportunity diagnosis (50,000 CNY / 20 days) or a single module, then expand to a full package after validation.",
+  },
 ];
 
 /* ============================== Resource pack ============================== */
@@ -1134,6 +1195,12 @@ export const RESOURCE_PACK = {
 export const NEWS = [
   {
     date: "2026-11",
+    title: "DADAFUTURE launches “Going Global + AI” marketing solution",
+    desc: "Nine core services, five cooperation models and keyword-based performance guarantees across build, acquisition, conversion and review — positioned as a going-global service provider and super marketing partner for factory exports, helping Chinese manufacturing and Chinese brands reach the world.",
+    href: "/news/overseas-ai-marketing-solution-en.html",
+  },
+  {
+    date: "2026-11",
     title: "“Going global + AI” offline practice salon, session 3 — now enrolling",
     desc: "December 17 (Thursday) 13:00–17:30, four speakers teaching only the playbooks they are running right now, ¥1,980 per person, only 20 seats, including a tool kit and one post-session 1v1 diagnosis.",
   },
@@ -1145,7 +1212,7 @@ export const NEWS = [
   {
     date: "2026-09",
     title: "DADAFUTURE × Yundian+ joint website goes live",
-    desc: "A refreshed home for the B2B factory global-growth super marketing partner, with the full service matrix and performance guarantee made public.",
+    desc: "A refreshed home for the going-global service provider and super marketing partner for factory exports, with the full service matrix and performance guarantee made public.",
   },
   {
     date: "2026-09",
